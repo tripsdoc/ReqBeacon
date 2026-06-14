@@ -95,32 +95,6 @@ git clone <repository-url>
 
 The app requires internet access because it sends HTTP/HTTPS requests to the saved API endpoints.
 
-## Project Structure
-
-```text
-app/src/main/java/com/tripsdoc/apistatuschecker/
-+-- MainActivity.kt
-+-- ApiStatusChecker.kt
-+-- adapter/
-|   +-- APIStatusAdapter.kt
-+-- data/db/
-|   +-- ApiDao.kt
-|   +-- ApiEndpointEntity.kt
-|   +-- ApiCheckHistoryEntity.kt
-|   +-- AppDatabase.kt
-+-- network/
-|   +-- ApiStatusChecker.kt
-|   +-- ApiCheckResult.kt
-+-- repository/
-|   +-- ApiRepository.kt
-+-- ui/
-|   +-- AddActivity.kt
-|   +-- ApiDetailActivity.kt
-|   +-- ListActivity.kt
-+-- worker/
-    +-- ApiCheckWorker.kt
-```
-
 ## Warning And Known Development Issues
 
 ### Global Cleartext HTTP Is Enabled
@@ -137,12 +111,6 @@ Before release, replace this with a safer domain-specific `network_security_conf
 
 Production APIs should use HTTPS.
 
-### Background Worker May Not Be Registered
-
-The project includes an `Application` class named `ApiStatusChecker` that schedules a periodic WorkManager check every 15 minutes. However, the manifest currently does not declare this class with `android:name`.
-
-If periodic background checks are expected, register the application class in `AndroidManifest.xml`.
-
 ### Manual Check Button Is Not Currently Wired
 
 The code currently checks APIs automatically while the main screen is active. A dedicated manual check/run button is not clearly wired in the current activity code. If the app should let users manually check a single endpoint on demand, add that action to the detail screen or list item UI.
@@ -157,7 +125,6 @@ The code currently checks APIs automatically while the main screen is active. A 
 - No hardcoded real token or password was found in the inspected source code. There is only an example token string in a code comment.
 - No obvious sensitive request/response logging was found.
 - Basic network error handling exists for timeout, unknown host, and general exceptions.
-- `data_extraction_rules.xml` still contains a generated TODO comment about backup include/exclude rules. Review backup behavior before release.
 
 ## Security Notes
 
