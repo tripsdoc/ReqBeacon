@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    <color name="colorPrimary">#008577</color>-->
+
+    <color name="colorPrimary">#403c80</color>
+    <color name="colorPrimaryDark">#312e61</color>
+    <color name="colorAccent">#34aeeb</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorSecond">#005085</color>
+    <color name="colorBlack">#000000</color>
+    <color name="colorText">#333333</color>
+    <color name="tabSelect">#40575757</color>
+    <color name="colorBG">#f0f0f0</color>
+
+    <color name="tagBlue">#3291a8</color>
+    <color name="tagRed">#cc1818</color>
+    <color name="tagYellow">#CCA518</color>
+    <color name="tagGreen">#18cc21</color>
+
+    <color name="colorLines">#80444444</color>
+    <color name="colorCard">#ffffff</color>
+    <color name="colorCardLines">#80444444</color>
+    <color name="colorStatus">#20444444</color>
+    <color name="colorTextDisabled">#9D9FA2</color>
+    <color name="colorThumb">#eeeeee</color>
+
+    <color name="BlueOp">#3291a8</color>
+    <color name="RedOp">#a60332</color>
+
+    <color name="colorOutline">#c9c9c9</color>
+    <color name="colorClear">#838383</color>
+    <color name="colorSearch">#88c9c9c9</color>
+
+    <color name="zdc_white_transparent">#77ffffff</color>
+    <color name="zdc_transparent_black">#99000000</color>
+
+</resources>
